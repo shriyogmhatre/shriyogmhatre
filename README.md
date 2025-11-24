@@ -29,24 +29,6 @@
 </p>
 <br/>
 
-<!-- STATS SECTION -->
-<div align="center">
-  <h2 style="color:#6a11cb;">📊 GitHub Stats</h2>
-
-  <div style="
-      background: linear-gradient(135deg,#2575fc33,#6a11cb33);
-      padding: 20px;
-      border-radius: 20px;
-      width: 85%;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      border: 1px solid #ffffff22;
-  ">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shriyogmhatre&show_icons=true&theme=tokyonight&hide_border=true" />
-    <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=shriyogmhatre&theme=tokyonight&hide_border=true" />
-  </div>
-</div>
-
-<br/>
 <div align="center">
  <h2 style="color:#6a11cb;">⚡ Technical Expertise</h2>
 
@@ -120,7 +102,7 @@
     <a href="mailto:shriyogmhatre01@gmail.com">
       <img src="https://skillicons.dev/icons?i=gmail" width="45" />
     </a>
-    <a href="https://linkedin.com" style="margin-left:10px;">
+    <a href="https://www.linkedin.com/in/mhatre-shriyog/" style="margin-left:10px;">
       <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
     </a>
     <a href="https://github.com/shriyogmhatre" style="margin-left:10px;">
